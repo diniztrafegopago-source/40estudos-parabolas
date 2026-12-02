@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>40 Estudos Guiados nas Parábolas de Jesus</title>
+<style>
+:root{--bg:#F2F5F1;--card:#FFFFFF;--ink:#16231F;--mut:#55655F;--line:#D5DDD6;--acc:#1F6F5C;--accT:#fff;--gold:#C8922A;--goldBg:#F6E7C3;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1815;--card:#18251F;--ink:#EAF1EC;--mut:#9FB1A8;--line:#2B3C34;--acc:#3FB596;--accT:#0B1411;--gold:#E3B24F;--goldBg:#3A3118;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F1815;--card:#18251F;--ink:#EAF1EC;--mut:#9FB1A8;--line:#2B3C34;--acc:#3FB596;--accT:#0B1411;--gold:#E3B24F;--goldBg:#3A3118;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:520px;margin:0 auto;padding:18px 20px 40px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0 0 14px;font-weight:700}
+h1{font-size:30px}h2{font-size:25px}h3{font-size:19px}
+p{margin:0 0 14px}.mut{color:var(--mut)}.c{text-align:center}
+.bar{height:6px;background:var(--line);border-radius:9px;overflow:hidden;margin:6px 0 28px}
+.bar i{display:block;height:100%;background:var(--gold);transition:width .4s}
+.tag{font-size:14px;color:var(--mut);margin-bottom:8px}
+.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:14px;padding:15px 16px;margin:0 0 10px;font:inherit;cursor:pointer}
+.opt:hover{border-color:var(--acc)}
+.opt .k{flex:none;width:22px;height:22px;border:1.5px solid var(--mut);border-radius:50%}
+.multi .opt .k{border-radius:6px}
+.opt.on{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,var(--card))}
+.opt.on .k{background:var(--acc);border-color:var(--acc)}
+.btn{display:block;width:100%;background:var(--acc);color:var(--accT);border:0;border-radius:14px;padding:17px;font:700 17px/1.2 inherit;font-family:inherit;text-align:center;text-decoration:none;cursor:pointer;margin:18px 0 8px}
+.btn[disabled]{opacity:.4;cursor:not-allowed}
+.btn.alt{background:transparent;color:var(--mut);font-weight:400;font-size:15px;padding:10px}
+.box{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 12px}
+.gold{background:var(--goldBg);border-color:var(--gold)}
+.verse{border-left:4px solid var(--gold);padding:4px 0 4px 14px;font-family:Georgia,serif;font-style:italic;margin:18px 0}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.cmp .box{margin:0;font-size:15px}.cmp ul{padding-left:18px;margin:8px 0 0}
+.cmp .a{border-color:var(--acc)}
+ul.ck{list-style:none;padding:0;margin:0 0 14px}ul.ck li{padding:6px 0 6px 30px;position:relative}
+ul.ck li::before{content:"✓";position:absolute;left:0;color:var(--acc);font-weight:700}
+details{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 10px}
+summary{font-weight:700;cursor:pointer}details p{margin:10px 0 0}
+input[type=text],input[type=email],input[type=tel]{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:15px 16px;margin:0 0 10px}
+input:focus,button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.pix{font:700 28px Georgia,serif}
+.tiers{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:14px 0 4px}
+.tier{background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:12px;padding:12px 4px;font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:2px;align-items:center}
+.tier b{font-size:17px}.tier span{font-size:12px;color:var(--mut);line-height:1.2}
+.tier.on{border-color:var(--gold);background:var(--goldBg);box-shadow:0 0 0 1px var(--gold)}
+.btn.gb{background:transparent;color:var(--ink);border:1.5px solid var(--gold);margin-top:0}
+.btn.gd{background:var(--gold);color:#16231F;margin:8px 0 0;padding:12px;font-size:15px}
+.keybox{border:1px solid var(--line);color:var(--mut);border-radius:10px;padding:8px 10px;margin-top:12px;word-break:break-all;font:12px ui-monospace,Menlo,Consolas,monospace;user-select:all}
+.btn.gh{background:transparent;color:var(--mut);border:1px solid var(--line);font-weight:400;font-size:14px;padding:10px;margin:8px 0 0}
+.st{display:flex;gap:12px;align-items:center;text-align:left;margin:0 0 10px}
+.st i{font-style:normal;font-size:21px;flex:none;width:40px;height:40px;border-radius:50%;background:var(--card);display:grid;place-items:center}
+.st span{font-size:16px;line-height:1.3}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.cd{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 10px;text-align:center;font-size:14px;color:var(--mut);line-height:1.3}
+.cd i{display:block;font-style:normal;font-size:30px;margin-bottom:4px}.cd b{display:block;color:var(--ink);font-size:15px}
+.stats{display:flex;gap:8px;margin:14px 0}.stats div{flex:1;background:var(--goldBg);border-radius:14px;padding:12px 6px;text-align:center;font-size:13px;line-height:1.25}.stats b{display:block;font:700 26px Georgia,serif}
+.tz{display:flex;gap:12px;align-items:center;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 10px}.tz i{font-style:normal;font-size:30px}.tz b{display:block}.tz span{font-size:14px;color:var(--mut);line-height:1.3;display:block}.tz em{font-style:normal;font-size:12px;color:var(--gold);display:block;margin-top:3px}
+.cy{display:flex;align-items:center;gap:4px;margin:12px 0;text-align:center;font-size:13px}.cy div{flex:1}.cy i{display:block;font-style:normal;font-size:30px}.cy u{text-decoration:none;color:var(--gold);font-size:20px}
+.stp{display:flex;gap:14px;align-items:center;margin:0 0 12px}.stp b{flex:none;width:36px;height:36px;border-radius:50%;background:var(--acc);color:var(--accT);display:grid;place-items:center;font-family:Georgia,serif}
+.fade{animation:f .35s ease}@keyframes f{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.fade{animation:none}.bar i{transition:none}}
+</style>
+</head>
+<body>
+<main id="app" aria-live="polite"></main>
+<script>
+// ====== CONFIGURE AQUI ======
+var CFG={
+  nome:"Semeando a Palavra",
+  siteUrl:"",   // endereço final do seu site (usado no botão de compartilhar no WhatsApp)
+  webhook:"",   // URL do webhook (Make/Zapier) que recebe os dados e dispara o WhatsApp após 5 min
+  linkAcesso:"https://drive.google.com/drive/folders/1JauW-aUst9IKgLERbHaf1390LNCMl4jM",   // link do material (Drive, Notion, área de membros...)
+  linkPix:"#",      // link de pagamento / Pix da contribuição
+  valor:"19,90",
+  pix:"482db9a6-bfdb-427c-b5d7-01da6644a858",
+  sobre:"Um projeto cristão criado para ajudar pessoas a entenderem a Palavra e voltarem a amá-la, uma parábola de cada vez.",
+  // Um link de pagamento por valor (Pix, Mercado Pago, Stripe...)
+  tiers:[{v:"19,90",l:"Sugerido",link:"https://mpago.li/1T9xuW3"}],
+  linkOutro:"https://link.mercadopago.com.br/infoproducto"   // link com valor livre ("pague quanto quiser")
+};
+// ============================
+var A={goal:"",rotina:"",bloq:[],des:[],nome:"",email:""};
+var S=[
+{t:"hero"},
+{t:"q",k:"goal",tag:"Seu momento com a Palavra",q:"Como está o seu devocional hoje?",o:["Leio quando dá, mas sem constância","Já fui constante, mas desanimei","Quero começar de verdade e não consigo","Leio todo dia, mas sinto que não entendo"]},
+{t:"q",k:"rotina",tag:"Rotina",q:"Como é o seu dia a dia?",o:["Corrido, sempre ocupado","Trabalho fora e chego exausto","Cuido da casa e da família","Tenho tempo, mas falta organização"]},
+{t:"m",k:"bloq",tag:"O que pesa",q:"O que mais atrapalha sua leitura bíblica?",s:"Marque tudo o que acontece com você:",o:["Abro a Bíblia e não sei por onde começar","Leio, mas não entendo o que Jesus quis dizer","Perco o foco e a mente vai longe","Esqueço um dia e acabo abandonando","Sinto culpa por não ser constante","Acho que não tenho tempo suficiente"]},
+
+{t:"agit"},
+{t:"m",k:"des",tag:"Quase lá",q:"O que você mais deseja viver na Palavra?",s:"Escolha todas que combinam com você:",o:["Entender de verdade o que estou lendo","Ter um momento diário com Deus sem culpa","Ver as parábolas aplicadas à minha vida","Ter constância sem depender de motivação","Ensinar minha família com segurança","Sentir meu coração aquecido de novo"]},
+{t:"sol"},
+{t:"teaser"},{t:"how"},
+{t:"cmp"},
+{t:"about"},{t:"faq"},
+{t:"lead"},
+{t:"done"},{t:"thanks"}
+];
+function sendLead(){if(!CFG.webhook)return;try{fetch(CFG.webhook,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({nome:A.nome,email:A.email,whatsapp:A.fone.length>11?A.fone:"55"+A.fone,respostas:A,enviar_apos_min:5,criado_em:new Date().toISOString()})})}catch(e){}}
+var T=0,i=0,app=document.getElementById("app");
+var ps=S.filter(function(s){return s.t!=="hero"}).length;
+function bar(){var n=Math.round(i/(S.length-1)*100);return '<div class="bar" role="progressbar" aria-valuenow="'+n+'" aria-valuemin="0" aria-valuemax="100"><i style="width:'+n+'%"></i></div>'}
+function go(n){i=n;render();window.scrollTo(0,0)}
+function nx(label,dis,id){return '<button class="btn" id="'+(id||"nx")+'"'+(dis?' disabled':'')+'>'+label+'</button>'}
+var CY='<div class="cy"><div><i>📖</i>Você recebe</div><u>→</u><div><i>💛</i>Você semeia</div><u>→</u><div><i>🌱</i>Outro recebe</div></div>';
+var V={
+agit:function(){return bar()+'<h2 class="c">Você não está falhando.<br>Falta direção.</h2><div class="g2"><div class="cd"><i>😔</i><b>Abre a Bíblia</b>não sabe por onde ir</div><div class="cd"><i>🤔</i><b>Lê o texto</b>mas não entende</div><div class="cd"><i>📅</i><b>Perde um dia</b>e vem a culpa</div><div class="cd"><i>🔁</i><b>Desiste</b>e recomeça do zero</div></div><p class="c">Esse ciclo se repete com muita gente. <b>E cada recomeço gasta um pouco da sua vontade.</b></p>'+nx('Quero quebrar esse ciclo')},
+sol:function(){return bar()+'<h2 class="c">40 estudos.<br>Uma parábola por vez.</h2><div class="stats"><div><b>40</b>estudos guiados</div><div><b>1</b>por vez, no seu ritmo</div><div><b>0</b>conhecimento prévio</div></div><div class="g2"><div class="cd"><i>📖</i><b>O texto</b>sem rodeios</div><div class="cd"><i>💡</i><b>O significado</b>em linguagem simples</div><div class="cd"><i>✍️</i><b>A aplicação</b>para viver hoje</div><div class="cd"><i>🙏</i><b>A oração</b>para fechar</div></div>'+(A.bloq.length?'<div class="box gold c">Você disse: <b>“'+A.bloq[0]+'”</b><br><span class="mut">Isso muda aqui.</span></div>':'')+nx('Quero espiar')},
+teaser:function(){var t=[['🌾','O Semeador','Em que tipo de terra seu coração está agora?'],['🐑','A Ovelha Perdida','Por que o pastor deixa 99 para buscar uma?'],['🏠','O Filho Pródigo','Existe um segundo filho que muita gente esquece.'],['💎','O Tesouro Escondido','O que o homem fez quando o encontrou?']];return bar()+'<p class="tag c">Uma espiadinha</p><h2 class="c">O que você vai descobrir</h2>'+t.map(function(x){return '<div class="tz"><i>'+x[0]+'</i><div><b>'+x[1]+'</b><span>'+x[2]+'</span><em>🔒 Estudo completo no seu acesso</em></div></div>'}).join('')+'<p class="c"><b>+36 parábolas</b> esperando por você.</p>'+nx('Quero descobrir tudo')},
+how:function(){return bar()+'<h2 class="c">Simples assim</h2><div class="stp"><b>1</b><span><b style="all:unset;font-weight:700">Receba o acesso</b> agora mesmo</span></div><div class="stp"><b>2</b><span><span style="font-weight:700">Abra um estudo</span> quando puder</span></div><div class="stp"><b>3</b><span><span style="font-weight:700">Entenda e aplique</span> no mesmo dia</span></div><p class="c mut">Perdeu um dia? Retome de onde parou. Sem placar, sem culpa.</p>'+nx('Continuar')},
+about:function(){return bar()+'<p class="tag c">Quem está por trás</p><h2 class="c">Um projeto para servir à Palavra</h2><div class="box c"><div style="font-size:40px">🌱</div><b>'+CFG.nome+'</b><div class="mut" style="font-size:15px;margin-top:4px">'+CFG.sobre+'</div></div><div class="g2"><div class="cd"><i>📖</i><b>Fiel à Bíblia</b>o texto em primeiro lugar</div><div class="cd"><i>🤝</i><b>Para todos</b>de qualquer igreja</div><div class="cd"><i>🙏</i><b>Feito com cuidado</b>tempo, oração e dedicação</div><div class="cd"><i>🔓</i><b>Você recebe antes</b>e só depois decide</div></div><h3 class="c">Como o projeto se sustenta</h3>'+CY+'<p class="c mut">Sem mensalidade. Quem é abençoado ajuda a manter tudo no ar para o próximo.</p><ul class="ck"><li>Criação de novos estudos</li><li>Manutenção do acesso</li><li>Levar a Palavra a mais pessoas</li></ul>'+nx('Faz sentido')},
+done:function(){var n=A.nome?A.nome.split(' ')[0]+', s':'S';return '<p class="tag c">Acesso liberado 🎉</p><h1 class="c">'+n+'eus 40 estudos estão prontos</h1><div class="box gold c"><div style="font-size:40px">🌱</div><h3>Você acabou de receber uma semente</h3><p style="margin:0">Quem recebe, semeia. Sua contribuição leva estes estudos a quem ainda não sabe por onde começar.</p>'+CY+'<hr style="border:0;border-top:1px solid var(--gold);opacity:.5;margin:10px 0"><p style="font-size:21px;font-weight:700;margin:4px 0 2px;font-family:Georgia,serif">Sugestão: R$ '+CFG.valor+'</p><p style="margin:0 0 4px">ou o valor que você puder.</p><div class="mut" style="font-size:13px">Um gesto pequeno para você, um recomeço para alguém.</div><div class="keybox" id="kv">'+CFG.pix+'</div><button class="btn gd" id="cp">Copiar chave Pix</button><a class="btn gh" id="oth" href="'+CFG.linkOutro+'" target="_blank" rel="noopener">Contribuir de outra maneira</a></div><p class="c" style="margin:0"><b>Sem condições de contribuir agora?</b><br>Sem pressa: aproveite o material e contribua quando sentir no coração. 💛</p><button class="btn" id="acc" onclick="clearTimeout(window.PT);go(S.length-1)">Acessar os 40 estudos agora</button><div class="verse">“A alma generosa prosperará, e quem sacia os outros também será saciado.” <span class="mut">Provérbios 11:25</span></div>'}
+};
+V.thanks=function(){var u=CFG.siteUrl||location.href.split('#')[0];var m='Oi! 🌱 Encontrei 40 estudos guiados sobre as parábolas de Jesus que estão me ajudando a entender a Bíblia. Achei que pode te abençoar também: '+u;return '<p class="tag c">Obrigado 💛</p><h1 class="c">Fique à vontade para abençoar o projeto</h1><p class="c">Se você já contribuiu, muito obrigado por fazer parte da missão. Se ainda não, sem pressa: aproveite o material e contribua quando sentir no coração.</p><a class="btn" href="'+CFG.linkAcesso+'" target="_blank" rel="noopener">Acessar os 40 estudos</a><hr style="border:0;border-top:1.5px solid var(--line);margin:28px 0"><h2 class="c">Semeie também compartilhando</h2><div class="c" style="font-size:38px">👤👤👤</div><p class="c">Pense em <b>3 pessoas</b> que gostariam de receber estes estudos e envie agora. Pode mudar o devocional de alguém.</p><a class="btn" style="background:#25D366;color:#0B1411" href="https://wa.me/?text='+encodeURIComponent(m)+'" target="_blank" rel="noopener">Compartilhar no WhatsApp</a>'};
+function render(){
+var s=S[i],h="";
+if(V[s.t]){h=V[s.t](s)}else if(s.t==="hero"){
+h='<p class="tag c">40 estudos bíblicos guiados</p><h1 class="c">Entenda as parábolas de Jesus e volte a ter um devocional que você consegue manter</h1><p class="c mut">Sem precisar saber teologia, sem pressa e com poucos minutos por dia. Responda 4 perguntas rápidas e veja como esse caminho se encaixa na sua rotina.</p><div class="verse">“Quem tem ouvidos para ouvir, ouça.” <span class="mut">Mateus 13:9</span></div>'+nx("Quero começar")+'<p class="c mut" style="font-size:14px">Leva cerca de 2 minutos. O material é entregue antes de qualquer contribuição.</p>';
+}else if(s.t==="q"||s.t==="m"){
+var m=s.t==="m",cur=A[s.k];
+h=bar()+'<p class="tag c">'+s.tag+'</p><h2 class="c">'+s.q+'</h2>'+(s.s?'<p class="c mut">'+s.s+'</p>':'')+'<div class="'+(m?"multi":"")+'">'+s.o.map(function(o,j){var on=m?cur.indexOf(o)>-1:cur===o;return '<button class="opt'+(on?" on":"")+'" data-o="'+j+'"><span class="k"></span><span>'+o+'</span></button>'}).join("")+'</div>'+(m?nx("Continuar",!cur.length):"");
+}else if(s.t==="agit"){
+h=bar()+'<h2>O que quase ninguém te diz sobre falta de constância</h2><p>Se você já abandonou a leitura, isso não quer dizer que falta fé. Na maioria das vezes, falta <b>direção</b>.</p><p>Quando você abre a Bíblia sem saber o que procurar, sem entender o contexto e sem um passo claro para o dia seguinte, ler vira esforço. E esforço sem retorno cansa.</p><div class="box gold"><b>O ciclo que se repete:</b><br>você começa animado, não entende uma passagem, perde um dia, sente culpa e para. Depois recomeça do zero.</div><p>Jesus ensinou usando histórias simples justamente para que as pessoas entendessem. As parábolas são uma das portas de entrada mais acessíveis para a Bíblia, quando existe alguém guiando você por elas.</p>'+nx("Faz sentido, continuar");
+}else if(s.t==="sol"){
+h=bar()+'<h2>Um estudo por vez, do jeito que cabe na sua rotina</h2><p>São <b>40 estudos bíblicos guiados</b> sobre as parábolas de Jesus. Cada um foi pensado para quem tem pouco tempo e quer entender de verdade.</p><ul class="ck"><li>Leitura do texto bíblico, sem rodeios</li><li>Explicação simples do contexto e do significado</li><li>Perguntas para refletir e aplicar no mesmo dia</li><li>Uma oração curta para fechar</li><li>Um passo de cada vez, sem culpa se você atrasar</li></ul><div class="box"><b>Você me disse:</b> '+(A.bloq.length?'“'+A.bloq[0].toLowerCase()+'”.':'que quer voltar à Palavra.')+'<br><span class="mut">Os estudos foram feitos para esse ponto exato.</span></div>'+nx("Ver como funciona");
+}else if(s.t==="how"){
+h=bar()+'<h2>Como funciona na prática</h2><div class="box"><h3>1. Você recebe o acesso</h3>Os 40 estudos chegam até você antes de qualquer pagamento.</div><div class="box"><h3>2. Reserva alguns minutos</h3>Leia um estudo quando puder: de manhã, no almoço ou à noite.</div><div class="box"><h3>3. Entende e aplica</h3>Cada parábola termina com uma pergunta e uma ação simples para viver o que aprendeu.</div><p class="mut">Se algum dia ficar sem ler, você retoma de onde parou. Sem placar e sem cobrança.</p>'+nx("Continuar");
+}else if(s.t==="cmp"){
+h=bar()+'<h2>Ler sem direção x ler com guia</h2><div class="cmp"><div class="box"><b>Sozinho, sem plano</b><ul><li>Não sabe por onde começar</li><li>Lê sem entender</li><li>Para ao primeiro atraso</li><li>Sente culpa</li></ul></div><div class="box a"><b>Com os estudos guiados</b><ul><li>Sabe o estudo de hoje</li><li>Entende o contexto</li><li>Retoma sem culpa</li><li>Aplica no dia a dia</li></ul></div></div><p>Não prometemos transformação instantânea. A proposta é simples: tornar a leitura clara o bastante para você querer voltar amanhã.</p>'+nx("Continuar");
+}else if(s.t==="faq"){
+var f=[["Sou iniciante. É para mim?","Sim. Os estudos explicam o contexto em linguagem simples, sem exigir conhecimento prévio."],["Tenho pouco tempo.","Cada estudo foi pensado para caber em poucos minutos. Você escolhe o ritmo."],["E se eu falhar alguns dias?","Nada se perde. Você retoma do estudo em que parou, sem recomeçar."],["Preciso pagar para receber?","Não. Você recebe o acesso primeiro. Depois, se o material abençoar sua vida, poderá contribuir de forma voluntária."],["De qual igreja ou denominação é?","O foco é o texto bíblico e o ensino de Jesus, para ajudar cristãos de qualquer igreja."]];
+h=bar()+'<h2>Dúvidas comuns</h2>'+f.map(function(x){return '<details><summary>'+x[0]+'</summary><p>'+x[1]+'</p></details>'}).join("")+nx("Quero receber meu acesso");
+}else if(s.t==="lead"){
+h=bar()+'<h2 class="c">Para onde enviamos seus estudos?</h2><p class="c mut">Você recebe o acesso agora. Não pedimos pagamento nesta etapa.</p><input type="text" id="nm" placeholder="Seu primeiro nome" autocomplete="given-name" value="'+A.nome+'"><input type="email" id="em" placeholder="Seu melhor e-mail" autocomplete="email" value="'+A.email+'"><input type="tel" id="fo" placeholder="Seu WhatsApp com DDD" autocomplete="tel" inputmode="tel" value="'+(A.fone||'')+'">'+nx("Liberar meu acesso",false,"lead");
+}else{
+var n=A.nome?A.nome.split(" ")[0]:"";
+h='<p class="tag c">Acesso liberado</p><h1 class="c">'+(n?n+', seus':'Seus')+' 40 estudos estão prontos</h1><div class="box gold c"><div class="st"><i>🎁</i><span><b>Seu acesso já está liberado.</b> Estude no seu ritmo.</span></div><div class="st"><i>🌱</i><span>O projeto continua com o <b>apoio de quem é abençoado</b>.</span></div><div class="st"><i>💛</i><span>Se te abençoar, <b>contribua</b> e ajude outras pessoas a receberem.</span></div><hr style="border:0;border-top:1px solid var(--gold);opacity:.5;margin:14px 0 10px"><p style="font-size:21px;font-weight:700;margin:4px 0 2px;font-family:Georgia,serif">Sugestão: R$ '+CFG.valor+'</p><p style="margin:0 0 4px">ou o valor que você puder.</p><div class="mut" style="font-size:13px">Contribuição voluntária, sem obrigação.</div><div class="keybox" id="kv">'+CFG.pix+'</div><button class="btn gd" id="cp">Copiar chave Pix</button><button class="btn gh" id="oth">Contribuir de outra maneira</button><div id="ol" style="display:none;margin-top:8px"><a class="btn gb" href="'+CFG.tiers[0].link+'" target="_blank" rel="noopener">Contribuir com R$ '+CFG.tiers[0].v+'</a><a class="btn gb" style="margin-top:8px" href="'+CFG.linkOutro+'" target="_blank" rel="noopener">Contribuir com outro valor</a></div></div><a class="btn" href="'+CFG.linkAcesso+'" target="_blank" rel="noopener">Acessar os 40 estudos</a><p class="c mut" style="font-size:14px">Prefere ler primeiro? Sem problema. Você pode contribuir depois, quando sentir no coração.</p><div class="verse">“A alma generosa prosperará, e quem sacia os outros também será saciado.” <span class="mut">Provérbios 11:25</span></div>';
+}
+app.innerHTML='<div class="fade">'+h+'</div>';
+var z=app.querySelectorAll(".opt");
+z.forEach(function(b){b.onclick=function(){var o=s.o[+b.dataset.o];
+if(s.t==="m"){var a=A[s.k],p=a.indexOf(o);p>-1?a.splice(p,1):a.push(o);render()}else{A[s.k]=o;setTimeout(function(){go(i+1)},180);b.classList.add("on")}}});
+var py=document.getElementById("pay");
+if(py){var ts=app.querySelectorAll(".tier");var up=function(){var o=T===CFG.tiers.length;py.href=o?CFG.linkOutro:CFG.tiers[T].link;py.textContent=o?"Contribuir com outro valor":"Contribuir com R$ "+CFG.tiers[T].v;document.getElementById("cw").style.display=o?"block":"none";ts.forEach(function(x,j){x.classList.toggle("on",j===T)})};ts.forEach(function(x,j){x.onclick=function(){T=j;up()}});up()}
+var cp=document.getElementById("cp");if(cp)cp.onclick=function(){var k=CFG.pix,ok=function(){cp.textContent="Chave copiada ✓";clearTimeout(window.PT);window.PT=setTimeout(function(){go(S.length-1)},20000)};try{navigator.clipboard.writeText(k).then(ok,function(){fb()})}catch(e){fb()}function fb(){var r=document.createRange();r.selectNodeContents(document.getElementById("kv"));var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand("copy");ok()}catch(e){cp.textContent="Toque e segure a chave para copiar"}}};
+var oth=document.getElementById("oth");if(oth)oth.onclick=function(){clearTimeout(window.PT);window.PT=setTimeout(function(){go(S.length-1)},20000)};
+var acc=document.getElementById("acc");if(acc)acc.onclick=function(e){e.preventDefault();clearTimeout(window.PT);go(S.length-1)};
+var b=document.getElementById("nx");if(b)b.onclick=function(){go(i+1)};
+var l=document.getElementById("lead");if(l)l.onclick=function(){
+var nm=document.getElementById("nm").value.trim(),em=document.getElementById("em").value.trim(),fo=document.getElementById("fo").value.replace(/\D/g,"");
+if(!nm||fo.length<10||!/^\S+@\S+\.\S+$/.test(em)){alert("Preencha seu nome, e-mail e WhatsApp com DDD.");return}
+A.nome=nm;A.email=em;A.fone=fo;sendLead();try{localStorage.setItem("lead",JSON.stringify({nome:nm,email:em}))}catch(e){}go(i+1)};
+}
+render();
+</script>
+</body>
+</html>
